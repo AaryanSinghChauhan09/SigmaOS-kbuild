@@ -1,5 +1,11 @@
 //! SigmaOS-kbuild — backend-dispatch library.
+//!
+//! Plus a Kbuild Makefile parser: obj-y/m/n lists, conditional
+//! obj-$(CONFIG_*) expansion, subdir descent with ccflags
+//! propagation, and builtin/module build plans.
 #![forbid(unsafe_code)]
+
+pub mod kbuild;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
