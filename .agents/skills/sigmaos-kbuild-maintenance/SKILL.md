@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kbuild-maintenance
-description: Maintain SigmaOS-kbuild (system): kbuild component
+description: "Maintain SigmaOS-kbuild (system): kbuild component"
 ---
 
 # SigmaOS-kbuild Maintenance & Parity Skill
