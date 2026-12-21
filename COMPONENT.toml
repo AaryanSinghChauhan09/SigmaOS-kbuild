@@ -7,7 +7,7 @@ description = "kbuild multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-kbuild"]
 depends_on = []
 
 [maturity]
