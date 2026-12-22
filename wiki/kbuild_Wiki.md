@@ -4,7 +4,7 @@ kbuild component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-kbuild`
 - **Maturity:** Implemented
 - **Language:** rust
 
